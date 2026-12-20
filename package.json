@@ -1,0 +1,13 @@
+{
+  "name": "create-josiah-templates",
+  "version": "1.0.1",
+  "type": "module",
+  "description": "Interactive starter CLI for josiahdev1 project templates",
+  "bin": {
+    "create-josiah-templates": "index.js"
+  },
+  "dependencies": {
+    "@clack/prompts": "^0.9.1",
+    "giget": "^2.0.0"
+  }
+}

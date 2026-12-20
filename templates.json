@@ -1,0 +1,68 @@
+[
+  {
+    "id": "nextjs",
+    "available": true,
+    "repo": "github:josiahdev1/nextjs-starter-template",
+    "badge": "[ Next.js      ]",
+    "label": "Next.js",
+    "desc": "Next.js + Tailwind CSS + shadcn/ui + Supabase",
+    "recommended": true,
+    "installCmd": "npm install",
+    "devCmd": "npm run dev"
+  },
+  {
+    "id": "laravel",
+    "available": false,
+    "repo": "github:josiahdev1/laravel-starter-template",
+    "badge": "[ Laravel PHP  ]",
+    "label": "Laravel PHP",
+    "desc": "Laravel + React / Inertia + Tailwind CSS",
+    "recommended": false,
+    "installCmd": "composer install",
+    "devCmd": "composer run dev"
+  },
+  {
+    "id": "laravelRust",
+    "available": false,
+    "repo": "github:josiahdev1/laravel-rust-starter-template",
+    "badge": "[ Laravel Rust ]",
+    "label": "Laravel Rust",
+    "desc": "Laravel Rust (Axum/Tokio) + Inertia / React / Tailwind",
+    "recommended": false,
+    "installCmd": "npm install",
+    "devCmd": "laravel dev"
+  },
+  {
+    "id": "laravelGo",
+    "available": false,
+    "repo": "github:josiahdev1/laravel-go-starter-template",
+    "badge": "[ Laravel Go   ]",
+    "label": "Laravel Go",
+    "desc": "Laravel Go (net/http) + Inertia / React / Tailwind",
+    "recommended": false,
+    "installCmd": "npm install",
+    "devCmd": "laravel dev"
+  },
+  {
+    "id": "rustTauri",
+    "available": false,
+    "repo": "github:josiahdev1/rust-tauri-starter-template",
+    "badge": "[ Rust + Tauri ]",
+    "label": "Rust + Tauri",
+    "desc": "Rust + Tauri + Vite & React Desktop App",
+    "recommended": false,
+    "installCmd": "npm install",
+    "devCmd": "npm run tauri dev"
+  },
+  {
+    "id": "phpVanilla",
+    "available": false,
+    "repo": "github:josiahdev1/php-starter-template",
+    "badge": "[ Vanilla PHP  ]",
+    "label": "Vanilla PHP",
+    "desc": "Lightweight PHP Starter",
+    "recommended": false,
+    "installCmd": null,
+    "devCmd": "php -S localhost:8000"
+  }
+]
